@@ -19,8 +19,8 @@ class SpeechNativeModule(reactContext: ReactApplicationContext) : ReactContextBa
     // Using a companion object for constants is the idiomatic Kotlin way
     companion object {
         private const val MODULE_NAME = "SpeechNativeModule"
-        private const val SPEECH_KEY = "8qSncfNGkmQXjreOWu1iQW1xkLnq3NLEOQzCFEfe4E383PLgHp0vJQQJ99BGAC1i4TkXJ3w3AAAYACOG54e7"
-        private const val SPEECH_REGION = "centralus"
+        private const val SPEECH_KEY = ""
+        private const val SPEECH_REGION = ""
         private const val PERMISSIONS_REQUEST_CODE = 5
     }
 
